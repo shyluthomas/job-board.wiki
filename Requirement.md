@@ -1,4 +1,4 @@
-# Yell's Front-End Engineering Coding Challenge
+# Requirement
 ## Welcome
 The goal of this coding challenge is to give you, the candidate, an idea of the kind of tasks you may be working on, and to give us an idea of what level your skills are at, as well as, more importantly, the way in which you approach solving problems.
 
