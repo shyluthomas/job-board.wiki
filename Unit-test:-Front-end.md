@@ -1,5 +1,9 @@
 # We are using vitest for the unit testing
-## install vitest ,react-testing-library,jsdom,jest,jest-dom
+## install 
+1. vitest ,
+1. react-testing-library,
+1. jsdom,jest,
+1. jest-dom
 > setup the vitest.config.ts.  => root directory
 `import {defineConfig} from 'vitest/config';
 
