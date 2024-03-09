@@ -13,3 +13,10 @@ export default defineConfig({
         environment: 'jsdom'
     }
 })`
+
+## need to add below dependancy for the path issue
+`https://www.npmjs.com/package/vite-tsconfig-paths`
+
+### update the vitest.config path as well
+
+`  plugins: [react(),tsconfigPaths()],`
