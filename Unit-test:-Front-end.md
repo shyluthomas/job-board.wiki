@@ -20,3 +20,10 @@ export default defineConfig({
 ### update the vitest.config path as well
 
 `  plugins: [react(),tsconfigPaths()],`
+
+
+# Run-in unit test
+## without ui
+ - nom run test
+## with ui
+nom run test:ui
