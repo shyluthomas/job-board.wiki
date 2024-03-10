@@ -28,8 +28,6 @@ We'll mostly be looking for evidence of your ability to:
 ![Entity Relationship Diagram](entity-relationship-diagram.png)
 
 
-## Submitting your solution
-Please create a GitHub repository for your solution, then push your changes there, complete with a `README` explaining what you've done, and then send us a link to it.
 
-## In the follow-up interview
-Following receipt of your submission, we will meet again to discuss the approach you took to creating your solution; what you might have done differently given more time; and perform some pair programming on enhancements for a feature of your choice (such as one that you didn't manage to complete due to original time constraints).
+
+
