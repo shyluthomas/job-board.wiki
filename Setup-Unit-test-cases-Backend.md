@@ -1,4 +1,4 @@
-# https://kulshekhar.github.io/ts-jest/docs/getting-started/installation/
+
 
 1. jest
 2.supertest
@@ -23,5 +23,5 @@ module.exports = {
   // clearMocks: true
 };`
 
-
+-- https://kulshekhar.github.io/ts-jest/docs/getting-started/installation/
 
